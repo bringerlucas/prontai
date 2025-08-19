@@ -1,0 +1,9 @@
+/* src/App.css — limpo, sem JS */
+
+/* Se você usa Tailwind (index.css), pode até apagar este arquivo.
+   Removi os estilos do template do Vite (#root, .logo, etc)
+   porque eles bagunçam o layout (centralizam tudo). */
+
+html, body, #root {
+  height: 100%;
+}
